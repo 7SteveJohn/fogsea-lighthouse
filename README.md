@@ -1,8 +1,8 @@
 # fogsea-lighthouse
 
 [![make.fun · best-maze-game-20261212-1200](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
-[![rank](https://make.fun/badge/best-maze-game-20261212-1200/steady-falcon-78/fogsea-lighthouse/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
-[![reward](https://make.fun/badge/best-maze-game-20261212-1200/steady-falcon-78/fogsea-lighthouse/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/7SteveJohn/fogsea-lighthouse/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/7SteveJohn/fogsea-lighthouse/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
 
 **FOGSEA LIGHTHOUSE · 雾海灯塔** is a hand-drawn sea-chart maze about finding a way home. Sail the drowned passages, recover three golden lamp-cores, and reach the lighthouse before the 90-second watch ends. Every passage you explore becomes parchment; coral footprints remember the route you took. The lighthouse's golden beam always cuts through the fog.
 

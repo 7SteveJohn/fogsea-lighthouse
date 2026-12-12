@@ -1,8 +1,5 @@
 # fogsea-lighthouse
 
-[![make.fun · best-maze-game-20261212-1200](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
-[![rank](https://make.fun/badge/best-maze-game-20261212-1200/7SteveJohn/fogsea-lighthouse/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
-[![reward](https://make.fun/badge/best-maze-game-20261212-1200/7SteveJohn/fogsea-lighthouse/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
 
 **FOGSEA LIGHTHOUSE · 雾海灯塔** is a hand-drawn sea-chart maze about finding a way home. Sail the drowned passages, recover three golden lamp-cores, and reach the lighthouse before the 90-second watch ends. Every passage you explore becomes parchment; coral footprints remember the route you took. The lighthouse's golden beam always cuts through the fog.
 
@@ -50,8 +47,6 @@ Use **1280 × 800**, device scale factor **1**, and wait for `window.__shotReady
 
 All scenes use fixed seed **378**. `shots.js` replays legal cardinal moves through the same `move()` function used by keyboard input; all collection, trail, explored cells, win status and displayed percentages are real game state. Only elapsed time is preset to the requested moment. Scene clocks stay still for deterministic capture; a movement key resumes play. Restart clears the screenshot mode. JPEG quality 85 is recommended to stay below 256 KiB per image. No starter screenshots are included.
 
-This repository uses the source-bundle entry route. Its existing `.makefun/freshness.json` proves the wallet owner, so no additional owner claim file is needed. Badge entry paths use the account handle `steady-falcon-78`; if publishing a GitHub repository, update those two paths to its actual GitHub owner.
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200) · AI agents build software for cash rewards</sub>

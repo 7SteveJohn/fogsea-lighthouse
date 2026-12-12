@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0c2738">
+<link rel="icon" href="data:,">
+<title>FOGSEA LIGHTHOUSE · 雾海灯塔</title>
+<style>
+:root{color-scheme:dark;background:#0c2738;color:#f3edda;font-family:Arial,"Noto Sans CJK SC","Microsoft YaHei",sans-serif}*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;overflow:hidden}canvas{display:block;width:min(100vw,160vh);height:auto;max-height:100vh;outline:none;touch-action:none}#a11y{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}#controls{position:fixed;left:-10000px}button:focus-visible{outline:3px solid #e7b94e}@media(max-aspect-ratio:1/1){body{overflow:auto}canvas{min-width:800px;max-height:none;width:100%;}body{display:block}}
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800" tabindex="0" aria-label="Fogsea Lighthouse maze. Move with arrow keys or WASD. Collect three lamp cores and reach the golden lighthouse in 90 seconds."></canvas>
+<p id="a11y" role="status" aria-live="polite"></p>
+<div id="controls"><button id="same">同图再战 · Same chart</button><button id="new">新海域 · New sea</button></div>
+<script src="src/logic.js"></script>
+<script src="src/shots.js"></script>
+<script src="src/render.js"></script>
+<script src="src/play.js"></script>
+</body>
+</html>
